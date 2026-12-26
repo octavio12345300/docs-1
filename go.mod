@@ -141,3 +141,5 @@ replace (
 	github.com/moby/buildkit => github.com/moby/buildkit v0.26.0
 	github.com/moby/moby/api => github.com/moby/moby/api v1.52.0
 )
+
+replace golang.org/x/crypto v0.45.0 => patch.socket.dev/gopatch/d7bbbb40-1cde-49ad-87ea-d839fcc1dc8e v0.45.0-socketpatch.1
